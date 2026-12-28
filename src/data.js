@@ -3,8 +3,8 @@ export const business = {
   phone: '+91 87503 14445',
   telephone: '+918750314445',
   whatsapp: '918750314445',
-  email: 'info@arkrealtyhomes.com',
-  // Original contact details retained; verify the email after rebranding.
+  email: 'info@rkprimeestate.com',
+  // Updated official email domain; confirm mailbox activation before public use.
   area: 'Haridwar, Uttarakhand, India',
 }
 export const properties = [

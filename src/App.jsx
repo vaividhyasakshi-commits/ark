@@ -10,7 +10,7 @@ const slides = [
  {img:'haridwar-ganga-aarti',alt:'Ganga evening aarti on the ghats of Haridwar',label:'Rooted in Haridwar',title:'Closer to nature.',accent:'Closer to home.',body:'Explore property in a region shaped by spirituality, nature and modern living.'}
 ];
 const iconBySocial={Facebook,Instagram,LinkedIn:Linkedin,YouTube:Youtube};
-function Logo(){return <a className="brand" href="#home" aria-label="RK Prime Estates home"><img src={asset('rk-prime-mark')} width="59" height="51" alt=""/><span><strong>RK PRIME</strong><small>ESTATES</small></span></a>}
+function Logo(){return <a className="brand" href="#home" aria-label="RK Prime Estates home"><img src={asset('rk-prime-logo')} width="120" height="115" alt="RK Prime Estates – Your trusted partner in real estate"/></a>}
 function Img({name,alt,className='',eager=false,...rest}){return <img src={asset(name)} alt={alt} className={className} loading={eager?'eager':'lazy'} decoding={eager?'sync':'async'} {...rest}/>}
 function SectionHeading({eyebrow,title,accent,description,center=false}){return <div className={'section-heading '+(center?'center':'')} data-reveal><div className="eyebrow"><span/>{eyebrow}</div><h2>{title} {accent&&<em>{accent}</em>}</h2>{description&&<p>{description}</p>}</div>}
 function App(){

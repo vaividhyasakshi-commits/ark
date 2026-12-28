@@ -33,7 +33,7 @@ Upload the contents of `dist` to the website root on your hosting provider. For 
 - `index.html`: title, description, Open Graph defaults, and RealEstateAgent JSON-LD.
 - The old career.html was not supplied. A concise careers email enquiry replaces the missing page.
 - Property finder filters category cards and records the preferred location for enquiry; it is not a live inventory or listings database.
-- Confirm the supplied original email (info@arkrealtyhomes.com), phone, company history (since 2013), legal registration, exact address, project details and partnership with the owner before launch. No RERA number was provided, so no registration achievement or guaranteed return is claimed.
+- Confirm activation of the updated email (info@rkprimeestate.com), phone, company history (since 2013), legal registration, exact address, project details and partnership with the owner before launch. No RERA number was provided, so no registration achievement or guaranteed return is claimed.
 - Social URLs belong to the original projects/partner and are labeled accordingly, rather than represented as RK Prime Estates profiles.
 
 ## SEO implementation
